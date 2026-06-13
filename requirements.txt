@@ -1,0 +1,14 @@
+# Core
+pydantic>=2.6
+pydantic-settings>=2.2
+litellm>=1.40
+
+# UI
+gradio>=4.0
+
+# Data / visualization
+pandas>=2.0
+plotly>=5.20
+
+# Band integration (install when wiring the SDK; imports as `thenvoi`)
+# band-sdk[pydantic-ai]>=0.1
